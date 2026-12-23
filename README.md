@@ -26,6 +26,9 @@ Windows 使用任务计划程序，安装后可运行 3-RunNow.cmd 立即尝试�
 
 ## 测试与限制
 
-Mac 版依据 WorkBuddy 5.12.3 的中文界面开发。Mac 版通过 8 项模拟测试，Windows 版通过 10 项模拟测试。尚未验证真实未领取状态下的完整流程，也未在 Windows 实机测试。若客户端提示与日志不一致，以客户端为准。
+- **Windows** 已有用户在实机上验证成功，另通过 10 项模拟测试。
+- **macOS** 依据 WorkBuddy 5.12.3 中文界面开发，已通过 8 项模拟测试，尚未验证从未领取到领取成功的完整流程。
+
+若客户端提示与日志不一致，以客户端为准。
 
 Mac 应用仅作本地签名，未经 Apple 公证。Windows 脚本未签名。如设备策略阻止运行，请遵循设备管理要求。Mac 用户也可安装 Xcode Command Line Tools 后，在源码目录运行 `./macOS/build.command` 编译并执行测试。Windows 判断逻辑可用 `powershell -NoProfile -File Windows/BuddyDaily.ps1 -Mode Test` 测试。
